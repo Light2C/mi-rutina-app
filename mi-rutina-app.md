@@ -80,7 +80,7 @@ Historial de cómo se creó esta app y cómo seguir actualizándola.
 ### Verificación
 - Test automático en Chrome sin interfaz: 28 comprobaciones, 26 pasan; las 2 restantes eran expectativas erróneas del test, no fallos de la app.
 - Corregidos tras revisar capturas: botón "volver" visible en inicio, título cortado, cabecera sin fondo al hacer scroll, capa oscura demasiado opaca.
-- No probada todavía en un iPhone real.
+- Probada en iPhone real (v1.0.1, 2027-01-01): fondos y efecto cristal se ven correctamente.
 
 ### Limitaciones conocidas de iOS
 - Los temporizadores no suenan con la app en segundo plano o la pantalla bloqueada (al volver marcan bien el tiempo).
