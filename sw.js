@@ -2,7 +2,7 @@
    - App shell: precache + stale-while-revalidate (funciona offline y se actualiza sola).
    - Fondos de Unsplash: cache-first con límite, para verlos también sin red.
    Sube CACHE_VERSION cuando cambies archivos para forzar la actualización. */
-const CACHE_VERSION = 'v1.0.0';
+const CACHE_VERSION = 'v1.0.1';
 const SHELL = `mirutina-shell-${CACHE_VERSION}`;
 const IMAGES = 'mirutina-img-v1';
 const MAX_IMAGES = 12;

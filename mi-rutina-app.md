@@ -100,7 +100,16 @@ Instalar en el iPhone: abrir https://light2c.github.io/mi-rutina-app/ en **Safar
 
 ---
 
-## 4. Cómo actualizar la app
+## 4. Cambios posteriores
+
+### v1.0.1 · 2027-01-01 · Fondos y efecto cristal
+- **Problema:** en el iPhone las imágenes de fondo no se veían y el cristal parecía negro sólido.
+- **Causa:** `html` y `body` tenían los dos fondo negro; el de `body` se pintaba encima de las capas de fondo fijas (que tenían `z-index` negativo). El cristal difuminaba ese negro.
+- **Solución:** fondo solo en `html`, `body` transparente, capas de fondo con `z-index` 0-2 y el contenido (`.app`) por encima con `z-index: 3`. `CACHE_VERSION` → `v1.0.1`.
+
+---
+
+## 5. Cómo actualizar la app
 
 ```bash
 cd /home/fserra/mi-rutina-app
